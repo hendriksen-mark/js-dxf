@@ -1,2 +1,2 @@
 #!/bin/bash -xe
-yarn test && npm version minor && npm publish
+yarn test && npm version minor  && npm login && npm publish

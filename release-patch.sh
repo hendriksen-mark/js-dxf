@@ -1,2 +1,2 @@
 #!/bin/bash -xe
-yarn test && npm version patch && npm publish
+yarn test && npm version patch  && npm login && npm publish
